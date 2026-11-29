@@ -136,6 +136,11 @@ Then:
 1. `/audio-production:install-deps` — audit and install required system tools (ffmpeg, librosa, deepfilternet, …) with explicit approval at each step.
 2. `/audio-production:onboard` — register your primary microphone and seed the user-data directory.
 
+## Complementary plugins
+
+- [`local-tts`](https://github.com/danielrosehill/Local-TTS-Plugin): Local text-to-speech: Kokoro, NeuTTS Air, Chatterbox
+- [`transcription-pipeline`](https://github.com/danielrosehill/Transcription-Pipeline): Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe…
+
 ## License
 
 MIT.
